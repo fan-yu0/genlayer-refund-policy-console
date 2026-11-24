@@ -44,3 +44,6 @@ The sample `ord-2026-114` loads as FULL_REFUND with 10000 basis points, 8 days a
 - Portal Projects form filled and validated on 2026-11-24. Screenshot:
   `../artifacts/refund_project_form_ready.png`.
 - Remaining: interactive reCAPTCHA and final submission confirmation in the Portal.
+- Submitted successfully on 2026-11-24 and visible in **My submissions** as
+  **Refund Policy Console**, category **Projects**, status **Pending review**,
+  with two validated evidence links.
