@@ -18,7 +18,7 @@ Evidence-backed merchant refund console with wallet-signed policy registration, 
 
 ## Description
 
-Refund Policy Console is a complete GenLayer application for consumer returns. Merchants register a public refund policy and fallback rules; buyers open a claim with their order reference, delivery age, and item condition. Anyone can trigger adjudication. Validators independently fetch the merchant's policy and agree on constrained rules, then deterministic contract code returns FULL_REFUND, PARTIAL_REFUND, DENIED, or REVIEW_REQUIRED. The console handles wallet connection, StudioNet switching, transaction finalization, execution-result checks, and fresh public reads. It exposes the extracted policy rules, the reason for the verdict, and a live refund_amount quote for any purchase amount. The policy publisher can withdraw claims. It ships a responsive interface, source, tests, documentation, and GitHub Pages deployment.
+Refund Policy Console is a complete GenLayer application for consumer returns. Merchants register a public refund policy and fallback rules; buyers open a claim with their order reference, delivery age, and item condition. Anyone can trigger adjudication. Validators independently fetch the merchant's policy and agree on constrained rules, then deterministic contract code returns FULL_REFUND, PARTIAL_REFUND, DENIED, or REVIEW_REQUIRED. The console handles wallet connection, StudioNet switching, transaction finalization, execution-result checks, and fresh public reads. It exposes the extracted policy rules, the reason for the verdict, and a live refund_amount quote for any purchase amount. The policy publisher can withdraw claims. The submitted repository is self-contained: it includes the adjudicator contract source, its policy example, 13 direct-mode contract tests, the responsive console, and GitHub Pages deployment.
 
 ## Usage step 1
 
@@ -33,7 +33,8 @@ The sample `ord-2026-114` loads as FULL_REFUND with 10000 basis points, 8 days a
 - Website: https://Fan-Yu0.github.io/genlayer-refund-policy-console/
 - Repository: https://github.com/Fan-Yu0/genlayer-refund-policy-console
 - Contract: https://explorer-studio.genlayer.com/address/0xfc261255773e316aBbd32cd474178376BAfdDD1d
-- Underlying contract: https://github.com/Fan-Yu0/refund-policy-adjudicator
+- Contract source: https://github.com/Fan-Yu0/genlayer-refund-policy-console/blob/master/contracts/refund_policy_adjudicator.py
+- Contract tests: https://github.com/Fan-Yu0/genlayer-refund-policy-console/tree/master/tests/direct
 - Required evidence: https://github.com/Fan-Yu0/genlayer-refund-policy-console
 
 ## Submission status
@@ -47,3 +48,6 @@ The sample `ord-2026-114` loads as FULL_REFUND with 10000 basis points, 8 days a
 - Submitted successfully on 2026-11-24 and visible in **My submissions** as
   **Refund Policy Console**, category **Projects**, status **Pending review**,
   with two validated evidence links.
+- Resubmission prepared on 2026-11-30 after Steward review: the repository now
+  includes the full adjudicator contract source and its direct-mode tests, so the
+  policy fetch, validator agreement, and console calls can be reviewed in one repo.

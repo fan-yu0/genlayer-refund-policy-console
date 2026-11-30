@@ -10,11 +10,11 @@ export const CONTRACT_URL = EXPLORER_URL + '/address/' + CONTRACT_ADDRESS
 export const SOURCE_URL =
   'https://github.com/Fan-Yu0/genlayer-refund-policy-console'
 export const CONTRACT_SOURCE_URL =
-  'https://github.com/Fan-Yu0/refund-policy-adjudicator'
+  'https://github.com/Fan-Yu0/genlayer-refund-policy-console/blob/master/contracts/refund_policy_adjudicator.py'
 export const SAMPLE_CLAIM_ID = 'ord-2026-114'
 export const SAMPLE_POLICY_ID = 'northwind-returns'
 export const SAMPLE_POLICY_URL =
-  'https://raw.githubusercontent.com/Fan-Yu0/refund-policy-adjudicator/master/examples/refund-policy.md'
+  'https://raw.githubusercontent.com/Fan-Yu0/genlayer-refund-policy-console/master/examples/refund-policy.md'
 
 export const SAMPLE_POLICY: PolicyForm = {
   policyId: 'northwind-returns-v2',

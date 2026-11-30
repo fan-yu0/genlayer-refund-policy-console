@@ -9,7 +9,8 @@ decisions, inspects the extracted rules, and reads the contract's refund quote.
 ## Contract
 
 - StudioNet contract: [`0xfc261255773e316aBbd32cd474178376BAfdDD1d`](https://explorer-studio.genlayer.com/address/0xfc261255773e316aBbd32cd474178376BAfdDD1d)
-- Contract source and direct-mode tests: [refund-policy-adjudicator](https://github.com/Fan-Yu0/refund-policy-adjudicator)
+- Contract source in this repository: [`contracts/refund_policy_adjudicator.py`](./contracts/refund_policy_adjudicator.py)
+- Direct-mode contract tests in this repository: [`tests/direct`](./tests/direct)
 - Live sample: `ord-2026-114`, a full refund against `northwind-returns`.
 
 ## Use it
@@ -42,6 +43,21 @@ contract and RPC are suitable for public use. To publish GitHub Pages:
 ```sh
 npm run deploy
 ```
+
+## Contract tests
+
+The submitted repository is self-contained: it includes the adjudicator contract,
+the policy example used by the live sample, and the direct-mode test suite. From this
+directory:
+
+```sh
+python -m venv .venv
+.venv/Scripts/pip install -r requirements.txt
+python -m pytest tests/direct -q
+```
+
+The suite exercises full, partial, denied and review outcomes, policy-rule extraction,
+fail-closed evidence handling, duplicate claims, and publisher-only withdrawal.
 
 ## Implementation notes
 
