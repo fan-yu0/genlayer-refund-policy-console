@@ -4,7 +4,7 @@ A complete GenLayer application for evidence-backed merchant refund adjudication
 The console registers public return policies, opens buyer claims, runs validator-backed
 decisions, inspects the extracted rules, and reads the contract's refund quote.
 
-**Live app:** https://Fan-Yu0.github.io/genlayer-refund-policy-console/
+**Live app:** https://ff12yy.github.io/genlayer-refund-policy-console/
 
 ## Contract
 

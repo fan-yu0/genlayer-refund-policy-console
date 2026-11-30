@@ -30,7 +30,7 @@ The sample `ord-2026-114` loads as FULL_REFUND with 10000 basis points, 8 days a
 
 ## Links
 
-- Website: https://Fan-Yu0.github.io/genlayer-refund-policy-console/
+- Website: https://ff12yy.github.io/genlayer-refund-policy-console/
 - Repository: https://github.com/Fan-Yu0/genlayer-refund-policy-console
 - Contract: https://explorer-studio.genlayer.com/address/0xfc261255773e316aBbd32cd474178376BAfdDD1d
 - Contract source: https://github.com/Fan-Yu0/genlayer-refund-policy-console/blob/master/contracts/refund_policy_adjudicator.py
