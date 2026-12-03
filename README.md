@@ -57,7 +57,9 @@ python -m pytest tests/direct -q
 ```
 
 The suite exercises full, partial, denied and review outcomes, policy-rule extraction,
-fail-closed evidence handling, duplicate claims, and publisher-only withdrawal.
+all-goods and scoped final-sale handling, divergent nested rules rejected by the
+validator comparison, fail-closed evidence handling, duplicate claims, and
+publisher-only withdrawal.
 
 ## Implementation notes
 
