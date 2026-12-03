@@ -8,7 +8,7 @@ decisions, inspects the extracted rules, and reads the contract's refund quote.
 
 ## Contract
 
-- StudioNet contract: [`0xfc261255773e316aBbd32cd474178376BAfdDD1d`](https://explorer-studio.genlayer.com/address/0xfc261255773e316aBbd32cd474178376BAfdDD1d)
+- StudioNet contract: [`0xCF25aBF93Bb45a72974B41078981F06bE94c5CF3`](https://explorer-studio.genlayer.com/address/0xCF25aBF93Bb45a72974B41078981F06bE94c5CF3)
 - Contract source in this repository: [`contracts/refund_policy_adjudicator.py`](./contracts/refund_policy_adjudicator.py)
 - Direct-mode contract tests in this repository: [`tests/direct`](./tests/direct)
 - Live sample: `ord-2026-114`, a full refund against `northwind-returns`.

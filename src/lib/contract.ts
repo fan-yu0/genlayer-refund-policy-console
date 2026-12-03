@@ -1,6 +1,6 @@
 import { createClient } from 'genlayer-js'
 import { studionet } from 'genlayer-js/chains'
-import { ExecutionResult, TransactionStatus } from 'genlayer-js/types'
+import { ExecutionResult } from 'genlayer-js/types'
 import type { CalldataEncodable } from 'genlayer-js/types'
 import { CONTRACT_ADDRESS, EXPLORER_URL, GENLAYER_RPC_URL } from '../config'
 import type {
@@ -158,19 +158,27 @@ async function submitTransaction(
     account: account as `0x${string}`,
     provider: getProvider() as never,
   })
+  const feeEstimate = await client.estimateTransactionFees({
+    leaderTimeunitsAllocation: 500n,
+    validatorTimeunitsAllocation: 1000n,
+  })
   onPhase('signing', 'Confirm the transaction in your wallet.')
   const hash = await client.writeContract({
     address: CONTRACT_ADDRESS as `0x${string}`,
     functionName,
     args,
     value: 0n,
+    fees: {
+      distribution: feeEstimate.distribution,
+      feeValue: feeEstimate.feeValue,
+    },
   }).catch((cause: unknown) => {
     throw normalizeWalletError(cause)
   })
   onPhase('submitted', 'Transaction submitted. Waiting for validator consensus.', hash)
   const receipt = await client.waitForTransactionReceipt({
     hash,
-    status: TransactionStatus.FINALIZED,
+    waitUntil: 'finalized',
     retries: 120,
     interval: 3000,
   })

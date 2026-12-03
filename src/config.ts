@@ -2,7 +2,7 @@ import type { ClaimForm, PolicyForm } from './types'
 
 export const CONTRACT_ADDRESS =
   import.meta.env.VITE_CONTRACT_ADDRESS ||
-  '0xfc261255773e316aBbd32cd474178376BAfdDD1d'
+  '0xCF25aBF93Bb45a72974B41078981F06bE94c5CF3'
 export const GENLAYER_RPC_URL =
   import.meta.env.VITE_GENLAYER_RPC_URL || 'https://studio.genlayer.com/api'
 export const EXPLORER_URL = 'https://explorer-studio.genlayer.com'
